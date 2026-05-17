@@ -1,0 +1,212 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+line-height:1.6;
+}
+
+header{
+font-size: 25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:30px;
+background:#111;
+color:white;
+}
+
+nav a{
+position: relative;
+right: 70px;
+color:white;
+margin-left:30px;
+text-decoration:none;
+font-weight:bold;
+transition: background 0.3s ease, color 0.3s ease;
+
+}
+
+nav a:hover{
+    color: rgb(226, 218, 218);
+}
+
+.hero{
+height:50vh;
+background:url("images/taxi.bg.webp") center/cover;
+background-color: rgb(255, 249, 233);
+background-position: 92% 40%;
+background-size: 600px;
+background-repeat:no-repeat;
+justify-content:left;
+align-items:left;
+color:black;
+text-align:left;
+
+}
+
+.hero h1{
+font-size:50px;
+padding-top: 40px;
+padding-left: 30px;
+}
+.hero p{
+    font-size:30px;
+padding-left: 30px;
+}
+
+.hero .p2{
+font-size:36px;
+padding-left: 30px;
+padding-top: 30px;
+font-weight:bold;
+
+}
+.btn{
+position: relative;
+left: 30px;
+top: 50px;
+padding:30px 40px;
+padding-top: 30px;
+background-color: rgb(255, 249, 233);
+text-decoration:none;
+color:black;
+font-weight:bold;
+border-radius: 8px;
+border: 2px solid black;
+transition: background 0.3s ease, color 0.3s ease;
+
+}
+
+.btn:hover{
+    background: rgb(226, 218, 218);
+
+}
+
+.services{
+padding:80px 20px;
+text-align:center;
+background-color: rgb(236, 233, 223);
+
+
+
+}
+
+
+h2{
+    font-size:40px;
+}
+.service-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background-color: rgb(236, 233, 223);
+padding:30px;
+width:250px;
+border-radius:10px;
+border: 2px solid black;
+
+}
+
+.fleet{
+padding:80px 20px;
+text-align:center;
+background:#fafafa;
+}
+
+.fleet-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.car{
+width:250px;
+}
+
+.car img{
+width:100%;
+height: 72%;
+border-radius:10px;
+}
+
+.booking{
+padding:80px 20px;
+text-align:center;
+}
+
+.booking form{
+display:flex;
+flex-direction:column;
+max-width:400px;
+margin:auto;
+gap:15px;
+}
+
+.booking input,
+.booking select{
+padding:10px;
+}
+
+.booking button{
+padding:12px;
+background:rgb(204, 198, 198);
+border:none;
+font-weight:bold;
+cursor:pointer;
+border-radius: 8px;
+}
+
+#priceResult{
+margin-top:20px;
+font-size:20px;
+font-weight:bold;
+}
+
+.contact{
+padding:80px 20px;
+text-align:center;
+background:#111;
+color:white;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+color:white;
+}
+
+@media(max-width:768px){
+
+nav{
+display:none;
+flex-direction:column;
+background:#111;
+position:absolute;
+top:60px;
+right:0;
+width:200px;
+}
+
+nav.active{
+display:flex;
+}
+
+
+
+.service-container,
+.fleet-container{
+flex-direction:column;
+align-items:center;
+}
+
+}

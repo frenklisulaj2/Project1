@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>City Taxi</title> 
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CityTaxi</div>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#fleet">Fleet</a>
+    <a href="#booking">Book</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+</header>
+
+
+<section id="home" class="hero">
+  <h1>Fast & Reliable Taxi Service</h1>
+  <p>Available throughout all of Albania</p><br>
+  <p class="p2">Book your ride in seconds</p>
+  <a href="#booking" class="btn">Book Now</a>
+</section>
+
+
+<section id="services" class="services">
+<h2>Our Services</h2>
+
+<div class="service-container">
+
+<div class="card">
+<h3>City Rides</h3>
+<p>Quick rides anywhere in the city.</p>
+</div>
+
+<div class="card">
+<h3>Airport Transfers</h3>
+<p>Reliable airport pickup and dropoff.</p>
+</div>
+
+<div class="card">
+<h3>Corporate Travel</h3>
+<p>Professional transport for businesses.</p>
+</div>
+
+</div>
+</section>
+
+
+<section id="fleet" class="fleet">
+<h2>Our Fleet</h2>
+
+<div class="fleet-container">
+
+<div class="car">
+<img src="images/SedanTaxi.jpg">
+<h3>Sedan</h3>
+<p>4 Seats</p>
+</div>
+
+<div class="car">
+<img src="images/SUVTaxi.webp">
+<h3>SUV</h3>
+<p>6 Seats</p>
+</div>
+
+<div class="car">
+<img src="images/taxivan.jpg">
+<h3>Van</h3>
+<p>8 Seats</p>
+</div>
+
+</div>
+</section>
+
+
+<section id="booking" class="booking">
+<h2>Book Your Ride</h2>
+
+<form id="bookingForm">
+
+<input type="text" id="pickup" placeholder="Pickup location" required>
+
+<input type="text" id="destination" placeholder="Destination" required>
+
+<input type="number" id="distance" placeholder="Distance (km)" required>
+
+<select id="carType">
+<option value="1">Sedan</option>
+<option value="2">SUV</option>
+<option value="3">Van</option>
+</select>
+
+<button type="submit">Calculate Price</button>
+
+</form>
+
+<p id="priceResult"></p>
+
+</section>
+
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+
+<p>+355 123 456</p>
+<p>citytaxi@email.com</p>
+<p>citytaxi</p>
+
+
+</section>
+
+
+<footer>
+<p>©2026 CityTaxi</p>
+</footer>
+
+<script src="index.js"></script>
+
+</body>
+</html>
